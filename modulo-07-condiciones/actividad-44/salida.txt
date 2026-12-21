@@ -1,0 +1,4 @@
+PS C:\Users\Elitebook\Documents\python-robotica> & 'C:\Users\Elitebook\AppData\Local\Python\pythoncore-3.15-64\python.exe' 'c:\Users\Elitebook\Documents\python-robotica\modulo-07-condiciones\actividad-44\solucion.py'
+parar
+seguir
+PS C:\Users\Elitebook\Documents\python-robotica> 
